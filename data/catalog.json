@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "evaluations": [
+    {
+      "id": "techno-ost-001",
+      "version": 1,
+      "subject": "Technologie",
+      "lesson": "Cycle de vie et choix d’un OST",
+      "title": "Cycle de vie, matériaux et développement durable",
+      "grade": "5e",
+      "questions": [
+        {
+          "id": "1",
+          "type": "ordering",
+          "topic": "Cycle de vie",
+          "statement": "Remets les six étapes du cycle de vie dans l’ordre.",
+          "options": [
+            "Étude de marché",
+            "Conception",
+            "Production",
+            "Distribution",
+            "Utilisation",
+            "Destruction / recyclage"
+          ],
+          "correct": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "explanation": "Le cycle commence par l’étude de marché et se termine par la destruction ou le recyclage.",
+          "points": 1
+        },
+        {
+          "id": "2",
+          "type": "single-choice",
+          "topic": "Définitions",
+          "statement": "À quoi correspond l’étude de marché ?",
+          "options": [
+            "La fabrication en série",
+            "L’interrogation sur la rentabilité du projet et les ventes potentielles",
+            "La mise en vente"
+          ],
+          "correct": 1,
+          "explanation": "On étudie la rentabilité et le nombre de ventes potentielles avant de concevoir.",
+          "points": 1
+        },
+        {
+          "id": "3",
+          "type": "single-choice",
+          "topic": "Définitions",
+          "statement": "À quelle étape élabore-t-on le cahier des charges et les prototypes ?",
+          "options": [
+            "Production",
+            "Distribution",
+            "Conception"
+          ],
+          "correct": 2,
+          "explanation": "La conception comprend le cahier des charges fonctionnel, les solutions techniques et les prototypes.",
+          "points": 1
+        },
+        {
+          "id": "4",
+          "type": "matching",
+          "topic": "Définitions",
+          "statement": "Associe chaque étape à sa définition.",
+          "options": [
+            "Production",
+            "Distribution",
+            "Utilisation",
+            "Destruction"
+          ],
+          "targets": [
+            "Fabrication en série",
+            "Mise en vente",
+            "Période d’usage par l’acheteur",
+            "Fin de vie de l’objet"
+          ],
+          "correct": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "explanation": "Ces quatre étapes suivent la conception.",
+          "points": 1
+        },
+        {
+          "id": "5",
+          "type": "single-choice",
+          "topic": "Économie circulaire",
+          "statement": "Pierre a cassé l’écran de son smartphone. Quelle solution prolonge directement sa durée de vie ?",
+          "options": [
+            "Le jeter",
+            "Le faire réparer",
+            "Acheter systématiquement un appareil neuf"
+          ],
+          "correct": 1,
+          "explanation": "Réparer évite de remplacer immédiatement l’appareil.",
+          "points": 1
+        },
+        {
+          "id": "6",
+          "type": "multiple-choice",
+          "topic": "Économie circulaire",
+          "statement": "Quels avantages présente l’économie circulaire ?",
+          "options": [
+            "Limiter la consommation de matières premières",
+            "Réduire les déchets",
+            "Augmenter systématiquement la fabrication de produits neufs",
+            "Limiter certaines consommations d’énergie"
+          ],
+          "correct": [
+            0,
+            1,
+            3
+          ],
+          "explanation": "Réparer, réutiliser et recycler permettent de limiter les ressources consommées et les déchets.",
+          "points": 1
+        },
+        {
+          "id": "7",
+          "type": "single-choice",
+          "topic": "Biodégradabilité",
+          "statement": "Quel objet est biodégradable rapidement selon le document ?",
+          "options": [
+            "Bouteille en verre",
+            "Pelure de fruit",
+            "Polystyrène"
+          ],
+          "correct": 1,
+          "explanation": "La pelure de fruit se dégrade relativement rapidement.",
+          "points": 1
+        },
+        {
+          "id": "8",
+          "type": "matching",
+          "topic": "Familles de matériaux",
+          "statement": "Associe les matériaux à leur famille.",
+          "options": [
+            "Bois",
+            "Acier",
+            "Verre",
+            "Plastique"
+          ],
+          "targets": [
+            "Organique naturel",
+            "Métallique",
+            "Minéral",
+            "Organique synthétique"
+          ],
+          "correct": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "explanation": "Le cours distingue les matériaux organiques, métalliques, minéraux et composites.",
+          "points": 1
+        },
+        {
+          "id": "9",
+          "type": "single-choice",
+          "topic": "Propriétés",
+          "statement": "Quelle propriété mesure la résistance à la déformation ?",
+          "options": [
+            "Densité",
+            "Rigidité",
+            "Aspect physique"
+          ],
+          "correct": 1,
+          "explanation": "La rigidité est la résistance à la déformation.",
+          "points": 1
+        },
+        {
+          "id": "10",
+          "type": "matching",
+          "topic": "Propriétés mécaniques",
+          "statement": "Associe chaque effort à sa déformation.",
+          "options": [
+            "Flexion",
+            "Compression",
+            "Traction",
+            "Torsion",
+            "Cisaillement"
+          ],
+          "targets": [
+            "Fléchissement",
+            "Rétrécissement ou écrasement",
+            "Allongement longitudinal",
+            "Rotation d’une section",
+            "Glissement relatif des sections"
+          ],
+          "correct": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "explanation": "Ces cinq efforts mécaniques sont représentés dans le tableau du cours.",
+          "points": 1
+        },
+        {
+          "id": "11",
+          "type": "single-choice",
+          "topic": "Propriétés",
+          "statement": "Que signifie la conductibilité thermique ?",
+          "options": [
+            "Capacité à transmettre la chaleur",
+            "Capacité à résister à une torsion",
+            "Masse par volume"
+          ],
+          "correct": 0,
+          "explanation": "La conductibilité thermique indique si le matériau laisse passer la chaleur.",
+          "points": 1
+        },
+        {
+          "id": "12",
+          "type": "multiple-choice",
+          "topic": "Critères de choix",
+          "statement": "Quels critères peuvent servir à choisir un OST ?",
+          "options": [
+            "Durabilité",
+            "Coût",
+            "Facilité d’utilisation",
+            "Impact environnemental",
+            "Nombre de lettres de son nom"
+          ],
+          "correct": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "explanation": "Le cours cite aussi la performance et l’autonomie.",
+          "points": 1
+        },
+        {
+          "id": "13",
+          "type": "single-choice",
+          "topic": "Critères de choix",
+          "statement": "Dans un tableau comparatif, l’objet ayant le plus de critères cochés est-il toujours le meilleur ?",
+          "options": [
+            "Oui",
+            "Non, certains critères peuvent être prioritaires"
+          ],
+          "correct": 1,
+          "explanation": "Le total ne suffit pas : certains critères sont plus importants que d’autres.",
+          "points": 1
+        },
+        {
+          "id": "14",
+          "type": "free-text",
+          "topic": "Valorisation",
+          "statement": "Explique la différence entre réutilisation et recyclage.",
+          "expected": "La réutilisation consiste à utiliser à nouveau un produit ou ses éléments ; le recyclage transforme les déchets en matière pour fabriquer de nouveaux produits.",
+          "explanation": "La réutilisation conserve un usage du produit ou de ses éléments, tandis que le recyclage valorise la matière.",
+          "points": 1
+        },
+        {
+          "id": "15",
+          "type": "single-choice",
+          "topic": "Impact environnemental",
+          "statement": "À quelles étapes du cycle de vie un objet peut-il avoir un impact environnemental ?",
+          "options": [
+            "Uniquement à la fin de vie",
+            "À toutes les étapes",
+            "Uniquement pendant son utilisation"
+          ],
+          "correct": 1,
+          "explanation": "Extraction, fabrication, transport, utilisation et fin de vie peuvent avoir des impacts.",
+          "points": 1
+        }
+      ]
+    }
+  ]
+}
