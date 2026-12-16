@@ -1,0 +1,2 @@
+# Reviso
+Application statique mobile de révision, sans dépendance ni serveur. Première évaluation de technologie niveau 5e. Lancer localement avec python3 -m http.server 8000, ouvrir http://localhost:8000. Pour GitHub Pages: Settings > Pages > Source: Deploy from a branch > main / (root). Chaque commit est ensuite publié automatiquement. Les données de révision restent dans localStorage; exporter régulièrement. L'installation PWA dépend du navigateur. Les réponses libres sont autoévaluées. Les contenus sont publics. Voir AGENTS.md pour ajouter des évaluations.
